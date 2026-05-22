@@ -1,0 +1,3 @@
+/mnt/c/Users/10985/Desktop/overspeed_hzhfinal/overspeed/build/CMakeFiles/SeamlessSketch.dir
+/mnt/c/Users/10985/Desktop/overspeed_hzhfinal/overspeed/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/10985/Desktop/overspeed_hzhfinal/overspeed/build/CMakeFiles/rebuild_cache.dir
